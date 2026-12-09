@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranav Kharat | IT Engineering Student &amp; Aspiring Software Developer</title>
+  <meta name="description"
+    content="Portfolio of Pranav Kharat, a Final-year Information Technology Engineering student at SPPU, Pune. Python programmer seeking software development internships and placements." />
+  <meta name="author" content="Pranav Kharat" />
+  <meta name="theme-color" content="#050816" />
+  <meta property="og:title" content="Pranav Kharat | IT Engineering Student" />
+  <meta property="og:description"
+    content="Final-year IT Engineering student and aspiring software developer seeking internships and placement opportunities." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Animated background -->
+  <div class="bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="grid-overlay"></span>
+  </div>
+
+  <!-- Cursor effects (hidden on touch devices) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Pranav Kharat - Home">
+        <span class="logo-mark">&lt;/&gt;</span> Pranav<span class="logo-dot">.</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Welcome to my portfolio</p>
+        <h1 class="hero-title reveal">Hi, I'm <span class="gradient-text">Pranav Kharat.</span></h1>
+        <p class="hero-subtitle reveal">IT Engineering Student | Aspiring Software Developer</p>
+        <p class="hero-typing reveal" aria-live="off">
+          <span class="typing-prefix">&gt;</span>
+          <span id="typed" data-words='["IT Engineering Student","Python Programmer","Aspiring Software Developer"]'>IT
+            Engineering Student</span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View My Projects <i class="fa-solid fa-arrow-right"
+              aria-hidden="true"></i></a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="socials reveal">
+          <a href="https://github.com/pranavkharat22" target="_blank" rel="noopener noreferrer" class="social-link"
+            aria-label="Pranav Kharat on GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/pranav-kharat-16477a3a4" target="_blank" rel="noopener noreferrer"
+            class="social-link" aria-label="Pranav Kharat on LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><i class="fa-solid fa-chevron-down"
+          aria-hidden="true"></i></a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">01 / About</p>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </header>
+        <div class="glass about-card reveal">
+          <p>
+            I am a Final-year Information Technology Engineering student at Savitribai Phule Pune University
+            with a strong interest in software development, programming and emerging technologies.
+          </p>
+          <p>
+            I enjoy understanding how software works and building a solid foundation in Python while
+            continuing to expand my technical knowledge. I am committed to learning consistently and
+            applying what I learn to real-world problems.
+          </p>
+          <ul class="chip-list" aria-label="Areas of interest">
+            <li class="chip">Software Development</li>
+            <li class="chip">Programming</li>
+            <li class="chip">Emerging Technologies</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">02 / Skills</p>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-lead">Technologies I work with. This section grows as I learn.</p>
+        </header>
+
+        <!--
+          To add a skill, copy one <li class="skill-card glass tilt reveal"> block below
+          and change the icon class and name. Font Awesome brand icons: https://fontawesome.com/icons
+        -->
+        <ul class="skill-grid" id="skillGrid">
+          <li class="skill-card glass tilt reveal">
+            <span class="skill-icon"><i class="fa-brands fa-python" aria-hidden="true"></i></span>
+            <h3>Python</h3>
+            <p>Programming language</p>
+          </li>
+          <li class="skill-card skill-card--next glass reveal" aria-label="More technologies coming soon">
+            <span class="skill-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+            <h3>More to come</h3>
+            <p>Currently learning</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">03 / Projects</p>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        </header>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- Placeholder shown until real projects are added -->
+          <article class="project-placeholder glass reveal" id="projectPlaceholder">
+            <div class="placeholder-icon"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></div>
+            <h3>Projects coming soon</h3>
+            <p>I'm currently building my project portfolio. Completed work will be showcased here with source code and
+              live demos.</p>
+            <a href="https://github.com/pranavkharat22" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Follow on GitHub
+            </a>
+          </article>
+
+          <!--
+            PROJECT CARD TEMPLATE: when you have a real project, delete the placeholder above
+            and uncomment/copy this block. Add your screenshot to assets/images/.
+
+          <article class="project-card glass tilt reveal">
+            <div class="project-media">
+              <img src="assets/images/your-project.png" alt="Screenshot of Project Name" loading="lazy" width="640" height="360" />
+            </div>
+            <div class="project-body">
+              <h3>Project Title</h3>
+              <p>Short description of what the project does and the problem it solves.</p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li class="tag">Python</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/pranavkharat22/REPO" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-ghost"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository</a>
+                <a href="https://your-demo-link" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">04 / Education</p>
+          <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item glass reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+            <div>
+              <h3>Information Technology Engineering</h3>
+              <p class="edu-school">Savitribai Phule Pune University (SPPU)</p>
+              <p class="edu-meta">Final-year student</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">05 / Certifications</p>
+          <h2 class="section-title"><span class="gradient-text">Certifications</span></h2>
+        </header>
+
+        <div class="cert-grid" id="certGrid">
+          <article class="cert-placeholder glass reveal">
+            <div class="placeholder-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+            <h3>Certifications coming soon</h3>
+            <p>Certificates will be listed here as I complete them.</p>
+          </article>
+
+          <!--
+            CERTIFICATE CARD TEMPLATE: delete the placeholder above and copy this block per certificate.
+
+          <article class="cert-card glass tilt reveal">
+            <div class="cert-media">
+              <img src="assets/images/your-certificate.png" alt="Certificate: Certificate Title" loading="lazy" width="640" height="440" />
+            </div>
+            <div class="cert-body">
+              <h3>Certificate Title</h3>
+              <p class="cert-org">Issuing Organization</p>
+              <p class="cert-date"><time datetime="2026-01">January 2026</time></p>
+              <a href="https://verification-link" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-ghost">Verify Certificate</a>
+            </div>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section class="section" id="objective">
+      <div class="container">
+        <div class="objective glass reveal">
+          <p class="section-tag">Career Objective</p>
+          <h2 class="section-title">Looking for <span class="gradient-text">internships &amp; placements</span></h2>
+          <p>
+            I am actively seeking software development internships and placement opportunities where I can
+            contribute, learn from experienced engineers and grow into a capable software developer.
+          </p>
+          <a href="#contact" class="btn btn-primary">Let's Connect <i class="fa-solid fa-arrow-right"
+              aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag">06 / Contact</p>
+          <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+          <p class="section-lead">Open to internship and placement conversations. Reach out on any of the channels
+            below.</p>
+        </header>
+
+        <ul class="contact-grid">
+          <li>
+            <a class="contact-card glass tilt reveal" href="https://github.com/pranavkharat22" target="_blank"
+              rel="noopener noreferrer">
+              <span class="contact-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/pranavkharat22</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card glass tilt reveal" href="https://www.linkedin.com/in/pranav-kharat-16477a3a4"
+              target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/pranav-kharat</span>
+            </a>
+          </li>
+          <li>
+            <!-- Replace the placeholder below with your real email, e.g. href="mailto:you@example.com" -->
+            <div class="contact-card contact-card--static glass reveal">
+              <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">pranavkharat.dev@gmail.com</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Pranav Kharat. All rights reserved.</p>
+      <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"
+          aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
